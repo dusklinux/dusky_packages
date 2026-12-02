@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo": "dusky",
   "arch": "x86_64",
-  "generated_at": "2026-11-27T17:22:18Z",
+  "generated_at": "2026-12-02T08:58:08Z",
   "packages": {
     "dusky_bluetooth": {
       "pkgname": "dusky_bluetooth",
@@ -10,11 +10,11 @@
       "pkgdesc": "Dusky Bluetooth native Rust Bluetooth manager for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_bluetooth-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "5c67d9618c0972c31997ec68d993e0b651298da779ec7834ac539a5559e9914b",
-      "size_bytes": 6058510,
-      "installed_size": 15962385,
-      "build_date": 1795782689,
-      "source_sha256": "de435993ab9591edd09dbc6a59367ccb07ed75ce484a95caba891fe20a1ab2d2"
+      "sha256": "3f4bd3e8bb2b9c422cc38866f69e24c6830c34edb087aa6c3552734c460b17fc",
+      "size_bytes": 6061273,
+      "installed_size": 15961233,
+      "build_date": 1796193112,
+      "source_sha256": "d73764db15c3a0cb2f9beb47877f9eff90ecd5861d8fcf07dffb75e13ca3259d"
     },
     "dusky_calculator": {
       "pkgname": "dusky_calculator",
@@ -22,10 +22,10 @@
       "pkgdesc": "Dusky Calculator native Rust calculator for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_calculator-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "dc3feec0f1894032278ee0ed39c663b07efc27666e540a4c7e9bff42a6ebf750",
-      "size_bytes": 5170152,
-      "installed_size": 13394577,
-      "build_date": 1795789298,
+      "sha256": "642a1f9a078aeb2322d1056441aa59f02a9467462bf17aa948f27800a7d18770",
+      "size_bytes": 5168405,
+      "installed_size": 13393601,
+      "build_date": 1796193163,
       "source_sha256": "21a463ed2f57ee53c6e635b58360477284447dcc437fa45add5fe9ce52a43596"
     },
     "dusky_calendar": {
@@ -34,10 +34,10 @@
       "pkgdesc": "Dusky Calendar native Rust calendar for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_calendar-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "65f7d9ad74050ad8480d4e21f4d409360cd0057a5aedd42ea0b5fefca55b0900",
-      "size_bytes": 6349003,
-      "installed_size": 17821097,
-      "build_date": 1795768734,
+      "sha256": "9b4fd33a80ec83534b8104b23be76c5538097d0e9f672adf10b2431565954b4e",
+      "size_bytes": 6350797,
+      "installed_size": 17819881,
+      "build_date": 1796193206,
       "source_sha256": "9bf7bf75a107046daf429ce87bfc438762f8b306055a1b21992997cc28e84c2a"
     },
     "dusky_casts": {
@@ -58,10 +58,10 @@
       "pkgdesc": "Dusky Center control center for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_center-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "f152a9c6cd7a82462736808259313de7bcef39723468293c8811d7d2d5f7cbbb",
-      "size_bytes": 5542265,
-      "installed_size": 14519955,
-      "build_date": 1795623699,
+      "sha256": "0ae769ae7c5fbcee6204cecc62d0640f837aaedf36324086ec64de5dbbc643e2",
+      "size_bytes": 5541038,
+      "installed_size": 14525192,
+      "build_date": 1796193255,
       "source_sha256": "7517608aaf916cb01493fdd7c972cfa9924f324d325c6ec52d47fa49034de4ff"
     },
     "dusky_clock": {
@@ -70,10 +70,10 @@
       "pkgdesc": "Dusky Clock native Rust clocks, alarms, stopwatch, and timers for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_clock-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "c7a798c8aa8894fb9de83800837f6178b9dd02c1490464fa6da7550c7bc6edfa",
-      "size_bytes": 5508786,
-      "installed_size": 15815473,
-      "build_date": 1795800087,
+      "sha256": "23a080bb81174013dcb9e40d3320dc0e2b9433c0a1da5ff6b07901c3e6b0fafb",
+      "size_bytes": 5510817,
+      "installed_size": 15813697,
+      "build_date": 1796193302,
       "source_sha256": "0dd79fc7fbd36749de68809a9ce805334dbc02cff8c4acc5c85dc02d1ac794ef"
     },
     "dusky_network": {
@@ -130,11 +130,11 @@
       "pkgdesc": "Dusky Tray control center for Hyprland",
       "arch": "x86_64",
       "filename": "x86_64/dusky_tray-1.0.0-8-x86_64.pkg.tar.zst",
-      "sha256": "14cd9238473d61fee09893a37b8a8dc939d24692ae54f9422163ae0fedf2974d",
-      "size_bytes": 4273850,
-      "installed_size": 13990697,
-      "build_date": 1795623939,
-      "source_sha256": "f9dfbff119fab66c57faf353319a964eca7bce9408ac3a346f0759a4b2e82736"
+      "sha256": "e880b502299893764d282cc79e74acb1c46e16d66304d10d60ab5b2a6f004303",
+      "size_bytes": 5412892,
+      "installed_size": 14018601,
+      "build_date": 1796193349,
+      "source_sha256": "b149f6ddcee30d9fbe33f4d54de761cff5b096ab0d269cf502fe1d9d2eacd36d"
     }
   }
 }
