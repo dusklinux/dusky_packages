@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo": "dusky",
   "arch": "x86_64",
-  "generated_at": "2026-12-03T10:58:38Z",
+  "generated_at": "2026-12-03T13:46:25Z",
   "packages": {
     "dusky_bluetooth": {
       "pkgname": "dusky_bluetooth",
@@ -66,15 +66,15 @@
     },
     "dusky_click": {
       "pkgname": "dusky_click",
-      "pkgver": "1.0.0-1",
+      "pkgver": "1.0.0-2",
       "pkgdesc": "Dusky Click native Rust procedural keyboard sound synthesizer for Hyprland",
       "arch": "x86_64",
-      "filename": "x86_64/dusky_click-1.0.0-1-x86_64.pkg.tar.zst",
-      "sha256": "01276522af88b79bea52a3f31670d2bd3d7926ba329f202d6da04b065c380be5",
-      "size_bytes": 489170,
-      "installed_size": 986690,
-      "build_date": 1796295502,
-      "source_sha256": "383106ee958c5d5ef6f7b704ac895813f7ae934bf7e73037258a1f616db52961"
+      "filename": "x86_64/dusky_click-1.0.0-2-x86_64.pkg.tar.zst",
+      "sha256": "c35099a033a943c3a88cddb260a4f32f88e5867fe071c523f4110d52a234aa4b",
+      "size_bytes": 859400,
+      "installed_size": 2217853,
+      "build_date": 1796305544,
+      "source_sha256": "57e8ae70897fc769c4bced3f04a761660dc467a00388ebeaefde2e3d65acca69"
     },
     "dusky_clock": {
       "pkgname": "dusky_clock",
