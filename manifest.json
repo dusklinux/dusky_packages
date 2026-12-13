@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo": "dusky",
   "arch": "x86_64",
-  "generated_at": "2026-12-03T13:46:25Z",
+  "generated_at": "2026-12-13T16:13:24Z",
   "packages": {
     "dusky_bluetooth": {
       "pkgname": "dusky_bluetooth",
@@ -126,15 +126,15 @@
     },
     "dusky_snap": {
       "pkgname": "dusky_snap",
-      "pkgver": "0.4.2-7",
+      "pkgver": "0.4.2-8",
       "pkgdesc": "Dusky Snap Wayland screenshot and annotation tool",
       "arch": "x86_64",
-      "filename": "x86_64/dusky_snap-0.4.2-7-x86_64.pkg.tar.zst",
-      "sha256": "97e0e7c78af6472334420e46a17cab1b4b24fe38563fefa1932a8eef12bd2857",
-      "size_bytes": 5971017,
-      "installed_size": 15918650,
-      "build_date": 1795623882,
-      "source_sha256": "34928e7800c530e48a791b39ce851676a7bb55b7b73cf42f125751bbacb13d67"
+      "filename": "x86_64/dusky_snap-0.4.2-8-x86_64.pkg.tar.zst",
+      "sha256": "42cc415ec8c415e928b15b29d5e43cac321302dddadca363e4bc0c175714edde",
+      "size_bytes": 5978441,
+      "installed_size": 15930970,
+      "build_date": 1797178335,
+      "source_sha256": "293a1a3bc89a65b2ba82c068d5e53addcc716408d3398c62fb3ba4211d9dc343"
     },
     "dusky_tray": {
       "pkgname": "dusky_tray",
