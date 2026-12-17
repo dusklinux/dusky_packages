@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repo": "dusky",
   "arch": "x86_64",
-  "generated_at": "2026-12-13T16:13:24Z",
+  "generated_at": "2026-12-17T06:33:12Z",
   "packages": {
     "dusky_bluetooth": {
       "pkgname": "dusky_bluetooth",
@@ -42,15 +42,15 @@
     },
     "dusky_casts": {
       "pkgname": "dusky_casts",
-      "pkgver": "0.3.0-1",
+      "pkgver": "0.3.0-2",
       "pkgdesc": "Dusky Casts Wayland podcast and local audio player",
       "arch": "x86_64",
-      "filename": "x86_64/dusky_casts-0.3.0-1-x86_64.pkg.tar.zst",
-      "sha256": "fe232d982e597e47ff2b68ee70394697fd9963d370c2027b29d9377356a0e95c",
-      "size_bytes": 9420729,
-      "installed_size": 23631063,
-      "build_date": 1795623601,
-      "source_sha256": "5158ace169e60565754c7afff3811e5e8ad5278fa5faa9c1b556f4c5c85cd802"
+      "filename": "x86_64/dusky_casts-0.3.0-2-x86_64.pkg.tar.zst",
+      "sha256": "c172676892eef4374235bac7eccf98c4f91becd96d539966975a31362df84c1e",
+      "size_bytes": 9473964,
+      "installed_size": 23721391,
+      "build_date": 1797489070,
+      "source_sha256": "ca71b545e2876b4edec11bcb85a4fe0ea674d6b371bcd76e4a8cd89d0a062cfe"
     },
     "dusky_center": {
       "pkgname": "dusky_center",
